@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SaveTheDate//AI Assistant//IT
+BEGIN:VEVENT
+UID:20260516T110000-giansam@example.com
+DTSTAMP:20250101T120000Z
+DTSTART:20260516T110000
+SUMMARY:Matrimonio di Gianfranco e Samantha
+DESCRIPTION:Celebrazione del matrimonio di Gianfranco e Samantha.\n\nLuogo: AGRITURISMO GREPPI, Strada Saluggia 110, 13044 Crescentino (VC)\n\nLink Google Maps:\nhttps://maps.app.goo.gl/Q98oi2fbjZu6ymTW6
+LOCATION:AGRITURISMO GREPPI, Strada Saluggia 110, 13044 Crescentino (VC)
+END:VEVENT
+END:VCALENDAR
